@@ -9,3 +9,55 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+.home-container{
+    min-height:100vh;
+    padding: 2rem;
+    background-size: cover;
+    background-position: center;
+}
+
+.modo-oscuro{
+    background-image: url("/workspaces/Semaforo-react-fps-128-AlexaExe/src/img/fondo-oscuro.gif");
+    color:white;
+}
+
+.modo-claro{
+    background-image: url("/workspaces/Semaforo-react-fps-128-AlexaExe/src/img/fondo-claro.gif");
+    color:black;
+}
+
+.semaforo{
+    background-color: rgb(34, 33, 33);
+    padding: 10px;
+    border-radius: 10px;
+    width:100px;
+    height: 240px;
+    display: flex;
+    flex-direction: column;
+    gap:13px;
+    align-items: center;
+}
+
+.luz{
+    width: 50px;
+    height:50px;
+    border-radius: 50%;
+}
+
+.luz-purple{
+   width: 50px;
+    height:50px;
+    border-radius: 50%;
+    background-color:rgb(130, 32, 221)
+}
+
+.poste{
+    width:40px;
+    height: 60px;
+    background-color: rgb(34, 33, 33);
+}
+
+.sombra-activa{
+    box-shadow: 0 0 20px 8px rgb(252, 198, 81);
+    transition: box-shadow 0.3s ease-in-out;
+}
